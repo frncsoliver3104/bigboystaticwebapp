@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Western Institute of Technology</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure custom colors and font -->
+    <script>
+        tailwind.config = {
+          theme: {
+            extend: {
+              colors: {
+                'primary': '#4F46E5', // Indigo 600
+                'secondary': '#10B981', // Emerald 500
+                'background-light': '#F9FAFB', // Gray 50
+                'text-dark': '#1F2937', // Gray 800
+              },
+              fontFamily: {
+                sans: ['Inter', 'sans-serif'],
+              },
+            }
+          }
+        }
+    </script>
+    <style>
+        /* Apply Inter font globally and ensure smooth scrolling */
+        body {
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        /* NOTE: The previous hero-background styles are removed 
+           since we are now using the image as a prominent content element. */
+    </style>
+</head>
+<body class="bg-background-light text-text-dark antialiased">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white shadow-md sticky top-0 z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo -->
+                <a href="#" class="flex-shrink-0 flex items-center">
+                    <!-- Display the logo image (WIT.png) -->
+                    <img src="WIT.png" alt="Western Institute of Technology Logo" class="h-10 w-auto">
+                    <span class="ml-3 text-xl font-bold tracking-tight text-text-dark">Western Institute of Technology</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section - Image is now a large, prominent content element -->
+        <section id="hero" class="py-16 md:py-24 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="lg:w-3/4 mx-auto">
+                    <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-text-dark leading-tight">
+                        Senior High School Building
+                    </h1>
+                    
+                    <!-- Large Image Display Area (Max height increased to make it bigger) -->
+                    <div class="mt-8 overflow-hidden rounded-xl shadow-2xl transform transition duration-500 hover:scale-[1.01] border-4 border-primary/20">
+                        <img src="WIT senior high.jpg" alt="Western Institute of Technology Senior High Building" 
+                             class="w-full max-h-[36rem] object-cover mx-auto"
+                             onerror="this.onerror=null; this.src='https://placehold.co/1200x480/312E81/FFFFFF?text=WIT+Building+Image+Missing'">
+        </section>
+        
+        <!-- PRISAA 2025 Section - Styled to match the design -->
+        <section id="prisaa" class="py-16 bg-background-light">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-text-dark leading-tight">
+                    PRISAA 2025
+                </h1>
+</body>
+</html>
